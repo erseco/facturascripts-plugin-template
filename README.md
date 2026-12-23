@@ -1,6 +1,8 @@
 # PluginTemplate para FacturaScripts
 
-[![codecov](https://codecov.io/gh/erseco/facturascripts-plugin-template/branch/main/graph/badge.svg)](https://codecov.io/gh/erseco/facturascripts-plugin-template)
+[![CI](https://github.com/erseco/facturascripts-plugin-template/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/erseco/facturascripts-plugin-template/actions/workflows/ci.yml)
+[![Cobertura](https://codecov.io/gh/erseco/facturascripts-plugin-template/branch/main/graph/badge.svg)](https://codecov.io/gh/erseco/facturascripts-plugin-template)
+[![FacturaScripts mínimo](https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fraw.githubusercontent.com%2Ferseco%2Ffacturascripts-plugin-template%2Fmain%2Ffacturascripts.ini&search=min_version%5Cs*%3D%5Cs*(%5B%5Cd.%5D%2B)&replace=%E2%89%A5%20%241&label=FacturaScripts&color=007bff)](https://facturascripts.com)
 
 Plantilla base para crear plugins de FacturaScripts con una estructura mínima, tests, Docker y workflows de CI/release.
 
